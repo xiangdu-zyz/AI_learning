@@ -1,0 +1,9 @@
+[submodule "BERT-pytorch"]
+	path = BERT-pytorch
+	url = git@github.com:xiangdu-zyz/Bert.git
+	branch = master
+
+[submodule "transformer/pytorch-transformer-from-scratch"]
+	path = transformer/pytorch-transformer-from-scratch
+	url = https://github.com/msmrexe/pytorch-transformer-from-scratch.git
+	branch = main

@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+
+# Local datasets and downloaded archives
+data/
+diffusion_model/data/
+*.tar.gz
+
+# Training outputs and model checkpoints
+diffusion_model/results/
+*.pt
+*.pth
+*.ckpt
+
+# Local logs and OS/editor files
+wget-log
+.DS_Store
+.idea/
+.vscode/
+.agents/
+.codex/
